@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { vars } from "@/lib/css";
 import { site, storeLinks } from "@/lib/site";
 import { LegalLink } from "./LegalLink";
@@ -42,6 +43,7 @@ export function Final() {
           <div className="fl">
             <LegalLink id="terms">Terms</LegalLink>
             <LegalLink id="privacy">Privacy</LegalLink>
+            <Link href="/delete-account">Delete account</Link>
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </div>
         </footer>

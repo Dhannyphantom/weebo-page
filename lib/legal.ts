@@ -375,7 +375,7 @@ const RAW: Record<"terms" | "privacy", LegalDoc> = {
         "h": "9. Your rights and controls",
         "blocks": [
           {
-            "p": "In the app you can edit your profile, set privacy and notification options, view and end sessions, change your password and email, download your data as JSON or CSV, and delete your account."
+            "p": "In the app you can edit your profile, set privacy and notification options, view and end sessions, change your password and email, download your data as JSON or CSV, and delete your account. You can also ask us to delete your account, or only some of your data, at weebo.app/delete-account."
           },
           {
             "p": "Depending on where you live you may also have the right to access, correct, delete, port, restrict or object to processing of your data, to withdraw consent, and to complain to a regulator (for example the Nigeria Data Protection Commission, an EU data protection authority or the UK ICO). California residents can ask to know, delete and correct their data and to opt out of sale or sharing. We do not sell or share data for cross-context ads, and we do not discriminate for using these rights."
