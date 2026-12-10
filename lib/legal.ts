@@ -34,7 +34,7 @@ const RAW: Record<"terms" | "privacy", LegalDoc> = {
   "terms": {
     "id": "terms",
     "title": "Terms of Service",
-    "updated": "November 17, 2026",
+    "updated": "December 10, 2026",
     "sections": [
       {
         "h": "1. Agreement",
@@ -149,7 +149,7 @@ const RAW: Record<"terms" | "privacy", LegalDoc> = {
             ]
           },
           {
-            "p": "Reports are reviewed by people. We may hide or remove content, warn, limit features, suspend or terminate accounts. You can appeal a decision in the app and a different moderator will review it, normally within 48 hours. You can block or mute anyone at any time."
+            "p": "Reports are reviewed by people. We may hide or remove content, warn, limit features, suspend or terminate accounts. You can appeal a decision in the app and a different moderator will review it, normally within 48 hours. You can block or mute anyone at any time. Our standards against child sexual abuse and exploitation are published at weebo.app/child-safety."
           }
         ]
       },
@@ -249,7 +249,7 @@ const RAW: Record<"terms" | "privacy", LegalDoc> = {
   "privacy": {
     "id": "privacy",
     "title": "Privacy Policy",
-    "updated": "November 17, 2026",
+    "updated": "December 10, 2026",
     "sections": [
       {
         "h": "1. Who we are",
@@ -389,7 +389,7 @@ const RAW: Record<"terms" | "privacy", LegalDoc> = {
         "h": "10. Children",
         "blocks": [
           {
-            "p": "Weebo is not for children under 13 and we do not knowingly collect their data. If we learn that a child under 13 has an account, we delete it. Parents or guardians who believe this has happened can contact help@weebo.app. For members aged 13 to 17, mature content stays hidden, chat invites are limited, and we encourage them to involve a parent or guardian in decisions about their data."
+            "p": "Weebo is not for children under 13 and we do not knowingly collect their data. If we learn that a child under 13 has an account, we delete it. Parents or guardians who believe this has happened can contact help@weebo.app. Our published standards against child sexual abuse and exploitation are at weebo.app/child-safety. For members aged 13 to 17, mature content stays hidden, chat invites are limited, and we encourage them to involve a parent or guardian in decisions about their data."
           }
         ]
       },

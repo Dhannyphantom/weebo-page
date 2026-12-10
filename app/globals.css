@@ -467,3 +467,14 @@ img.ph{color:transparent}
 .dx-i{display:grid;gap:6px;margin:16px 0}.dx-i span{font-weight:600;font-size:15px}.dx-i input,.dx-i textarea{font:inherit;padding:12px 14px;border-radius:14px;border:1px solid rgba(20,24,31,.2);background:#fff;color:inherit;width:100%}.dx-i input:focus-visible,.dx-i textarea:focus-visible,.dx-b:focus-visible{outline:3px solid #14181F;outline-offset:2px}
 .dx-b{margin-top:8px;padding:14px 26px;border-radius:28px;background:#14181F;color:#fff;font:600 16px Outfit;cursor:pointer}.dx-err{color:#B3261E;margin-top:8px;font-weight:600}.dx-ok{margin-top:14px;padding:14px 16px;border-radius:16px;background:var(--lime,#C6FF3D)}
 @media(max-width:860px){.dx-cols{grid-template-columns:1fr}.dx-t thead{display:none}.dx-t,.dx-t tbody,.dx-t tr,.dx-t td{display:block;width:100%}.dx-t tr{padding:12px 0;border-bottom:1px solid rgba(20,24,31,.12)}.dx-t td{border:0;padding:4px 0}.dx-t td::before{content:attr(data-l);display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;opacity:.55}}
+
+/* /child-safety (reuses the .dx card styles) */
+.cs .dx-card ul{padding-left:22px}
+.cs-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.cs-p{display:grid;gap:4px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.08)}.cs-p b{font-weight:600;color:var(--lime,#C6FF3D)}.cs-p span{opacity:.82;font-size:15px;line-height:1.55}
+.cs .dx-steps b{display:block}
+.cs-orgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.cs-org{display:grid;gap:3px;padding:16px 18px;border-radius:18px;background:#fff;border:2px solid transparent;transition:border-color .25s}.cs-org:hover,.cs-org:focus-visible{border-color:#14181F}.cs-org b{font-weight:600}.cs-org small{opacity:.65}.cs-org span{font-size:15px;line-height:1.5;opacity:.85}
+.cs a:not(.pill):not(.cs-org):not(.x){text-decoration:underline;text-underline-offset:3px}.cs .dx-jump a,.cs .lh a{text-decoration:none}
+.cs .dx-hero a{color:var(--lime,#C6FF3D)}
+@media(max-width:860px){.cs-grid,.cs-orgs{grid-template-columns:1fr}}

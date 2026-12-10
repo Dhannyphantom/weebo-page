@@ -43,6 +43,7 @@ export function Final() {
           <div className="fl">
             <LegalLink id="terms">Terms</LegalLink>
             <LegalLink id="privacy">Privacy</LegalLink>
+            <Link href="/child-safety">Child safety</Link>
             <Link href="/delete-account">Delete account</Link>
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </div>
